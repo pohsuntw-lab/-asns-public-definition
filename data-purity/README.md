@@ -42,11 +42,11 @@ This publication argues that industrial data must not be treated as equivalent m
 ```
 
 - **UID (Unit ID):** the equipment identifier unique within a plant.  
-  **UID（設備識別碼）：**廠區內唯一的設備身分。
+  UID（設備識別碼）：廠區內唯一的設備身分。
 - **CID (Channel ID):** the stable number of a specific data channel under one UID.  
-  **CID（通道識別碼）：**同一UID之下特定資料通道的穩定編號。
+  CID（通道識別碼）：同一UID之下特定資料通道的穩定編號。
 - **UID + CID:** the verifiable identity of a physical data channel within the plant.  
-  **UID＋CID：**共同構成廠區內可驗證的物理資料通道身分。
+  UID＋CID：共同構成廠區內可驗證的物理資料通道身分。
 
 UID, CID, data purity, and the P0-P4 lineage classification are author-defined concepts in this publication. They are not represented as existing international standards.
 
