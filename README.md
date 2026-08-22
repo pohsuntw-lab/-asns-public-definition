@@ -10,23 +10,25 @@ ASNS is an evidence-first architecture for industrial AI. It structures channel 
 
 This repository asks a foundational question: **What kind of perception and memory architecture does AI require before it can enter the physical world?**
 
-[繁體中文](#繁體中文) · [English](#english) · [White Papers](#white-papers) · [Citation](#citation) · [Technical Notice](#technical-notice)
+[繁體中文](#繁體中文) · [English](#english) · [White Papers](#white-papers) · [Data Purity Paper](./data-purity/) · [Citation](#citation) · [Technical Notice](#technical-notice)
 
 ---
 
 ## Status of the Terms Used in This Repository
 
-ASNS, vCAN, EDC, Tagger, and CID are author-defined technical terms used by Embodied Worker Co., Ltd. and Kangaroo TEC Corporation to describe an implemented evidence-first industrial AI architecture. They are not presented as existing international standards.
+ASNS, vCAN, EDC, Tagger, UID, and CID are author-defined technical terms used by Embodied Worker Co., Ltd. and Kangaroo TEC Corporation to describe an implemented evidence-first industrial AI architecture. They are not presented as existing international standards.
 
 - **ASNS** is the overall sensing, evidence, and knowledge architecture.
 - **vCAN** is an identity-aware sensing communication protocol and data language implemented on CAN 2.0B.
 - **EDC** is the edge-side data core used to preserve and serve L1 time-series evidence.
 - **Tagger** is the engineering workspace used for replay, annotation, baseline formation, and reviewed knowledge.
-- **CID** is the stable identity assigned to a physical data channel.
+- **UID (Unit ID)** is the equipment identifier unique within a plant.
+- **CID (Channel ID)** is the stable number assigned to a specific data channel under one UID.
+- **UID + CID** jointly form the verifiable identity of a physical data channel within the plant.
 
 This repository publishes architectural roles, engineering boundaries, minimum evidence requirements, and verification principles. It does not publish internal frame formats, firmware, source code, algorithms, security configurations, or other proprietary implementation details.
 
-中文說明：ASNS、vCAN、EDC、Tagger與CID為具象職人股份有限公司及肯革陸科技用於描述Evidence-First工業AI架構及現行實作的自定義技術名稱，並非既有國際標準。本儲存庫公開其架構角色、工程邊界、最低證據要求與驗證原則，不公開內部訊框格式、韌體、原始碼、演算法、資安配置及其他專有實作細節。
+中文說明：ASNS、vCAN、EDC、Tagger、UID與CID為具象職人股份有限公司及肯革陸科技用於描述Evidence-First工業AI架構及現行實作的自定義技術名稱，並非既有國際標準。本儲存庫公開其架構角色、工程邊界、最低證據要求與驗證原則，不公開內部訊框格式、韌體、原始碼、演算法、資安配置及其他專有實作細節。
 
 ## Why ASNS
 
@@ -59,12 +61,12 @@ flowchart TD
 The minimum public L1 record is:
 
 ```text
-{CID, Timestamp, Time Semantics, Value, Acquisition State, Source Type, Configuration Version}
+{UID, CID, Timestamp, Time Semantics, Value, Acquisition State, Source Type, Configuration Version}
 ```
 
 ## Public Verification Conditions
 
-An ASNS-aligned deployment should be able to demonstrate stable CID, explicit timestamp semantics, acquisition state stored with value, traceable source and configuration version, no supported path to overwrite historical L1, recalculable and versioned L2, human-reviewed L3, and AI conclusions linked to identifiable evidence.
+An ASNS-aligned deployment should be able to demonstrate stable UID and CID, explicit timestamp semantics, acquisition state stored with value, traceable source and configuration version, no supported path to overwrite historical L1, recalculable and versioned L2, human-reviewed L3, and AI conclusions linked to identifiable evidence.
 
 Using CAN, Modbus, an edge database, a time-series database, or an annotation tool does not by itself establish alignment with ASNS. Conversely, an external system may follow similar Evidence-First AI principles without claiming to be an ASNS implementation.
 
@@ -84,11 +86,11 @@ Native vCAN evidence is classified as **L1-V**. Within the currently verified st
 
 ### 五項核心原則
 
-1. **CID是資料身分；Tag是人類可讀別名。**
+1. **UID識別設備，CID識別通道；UID＋CID共同構成可驗證的資料身分，Tag則是人類可讀別名。**
 2. **時間必須具有明確語意。**事件時間、接收時間與入庫時間不得混為一談。
 3. **採集狀態必須與數值共同保存。**通訊異常不能被誤判為物理異常。
 4. **L1在系統支援介面內對使用者不可覆寫。**修正與轉換應在具版本的L2產生。
-5. **每一項判斷都必須能回到證據。**AI結論應指出CID、時間區間、資料粒度、L2版本與知識來源。
+5. **每一項判斷都必須能回到證據。**AI結論應指出AI結論應指出UID、CID、時間區間、資料粒度、L2版本與知識來源。
 
 AI可以修正判斷，但不能為了符合新判斷而修改歷史證據。
 
@@ -134,7 +136,7 @@ This bilingual research paper argues that industrial AI must evaluate data linea
 
 ## Version 1.3 Changes
 
-- Declares the status of ASNS, vCAN, EDC, Tagger, and CID as author-defined technical terms rather than existing international standards.
+- Declares the status of ASNS, vCAN, EDC, Tagger, UID, and CID as author-defined technical terms rather than existing international standards.
 - Separates the ASNS architectural proposition from the current vCAN, EDC, and Tagger implementations.
 - Defines public responsibilities and explicit non-responsibilities for each component.
 - Adds eight minimum publicly verifiable conditions for an ASNS-aligned deployment.
@@ -156,7 +158,7 @@ Machine-readable citation metadata is provided in [`CITATION.cff`](./CITATION.cf
 
 ## Keywords
 
-ASNS, AI Sensory Neural System, vCAN, Volapük CANBUS, EDC, EdgeAI Data Core, Tagger, Evidence-First AI, Physical AI, Industrial AI, CID, Channel Identity, Event Time, Acquisition State, Time Semantics, Source Lineage, Time-Series Evidence, L1, L2, L3, Historical Replay, Auditable Knowledge, Golden Baseline, Deviation Management, Public Verification Conditions.
+Industrial AI, Data Purity, Data Lineage, Provenance, UID, Unit Identity, CID, Channel Identity, UID + CID, Event Time, Acquisition State, Time Semantics, Source Lineage, Time-Series Evidence, L1, L2, L3, Historical Replay, Auditable Knowledge, Golden Baseline, Deviation Management, Public Verification Conditions.
 
 ## Author and Publisher
 
@@ -166,9 +168,9 @@ ASNS, AI Sensory Neural System, vCAN, Volapük CANBUS, EDC, EdgeAI Data Core, Ta
 
 ## Technical Notice
 
-ASNS, vCAN, EDC, Tagger, and CID are author-defined technical terms and are not presented as existing international standards. This repository publicly describes their architectural principles, public contracts, and verification boundaries. It does not constitute a complete communication protocol, product specification, performance warranty, safety-control design, or authorization to reproduce an implementation. Actual functions and sampling capabilities are governed by official product specifications, deployment design, and verification results. Internal frame formats, algorithms, firmware, source code, security configurations, customer data, and undisclosed implementation details are outside the scope of this publication.
+ASNS, vCAN, EDC, Tagger, UID, and CID are author-defined technical terms and are not presented as existing international standards. This repository publicly describes their architectural principles, public contracts, and verification boundaries. It does not constitute a complete communication protocol, product specification, performance warranty, safety-control design, or authorization to reproduce an implementation. Actual functions and sampling capabilities are governed by official product specifications, deployment design, and verification results. Internal frame formats, algorithms, firmware, source code, security configurations, customer data, and undisclosed implementation details are outside the scope of this publication.
 
-本文使用的ASNS、vCAN、EDC、Tagger與CID為自定義技術名稱，並非既有國際標準。本儲存庫公開說明其架構原則、公開契約與驗證邊界，不構成完整通信協定、產品規格、性能保證、安全控制設計或實作授權。內部訊框格式、演算法、韌體、原始碼、資安配置、客戶資料與其他未公開實作細節不在本次公開範圍內。
+本文使用的ASNS、vCAN、EDC、Tagger、UID與CID為自定義技術名稱，並非既有國際標準。本儲存庫公開說明其架構原則、公開契約與驗證邊界，不構成完整通信協定、產品規格、性能保證、安全控制設計或實作授權。內部訊框格式、演算法、韌體、原始碼、資安配置、客戶資料與其他未公開實作細節不在本次公開範圍內。
 
 See [`COPYRIGHT.md`](./COPYRIGHT.md) for the rights statement.
 
