@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use or discuss this work, please cite it as below."
+title: "Data Purity: Industrial AI Must Take Data Lineage Seriously"
+type: article
+version: "2.2"
+date-released: 2026-08-23
+authors:
+  - family-names: "CHUEH"
+    given-names: "POHSUN"
+publisher:
+  name: "Embodied Worker Co., Ltd."
+repository-code: "https://github.com/pohsuntw-lab/asns-public-definition"
+url: "https://github.com/pohsuntw-lab/asns-public-definition/tree/main/data-purity"
+abstract: >-
+  This paper defines data purity as the degree to which identity, event-time
+  semantics, acquisition state, configuration context, transformation history,
+  and replayability are preserved from physical event to AI consumption. It
+  introduces UID plus CID identity, a six-dimensional purity profile, five veto
+  conditions, and a P0-P4 industrial data-lineage classification.
+keywords:
+  - data purity
+  - data lineage
+  - data provenance
+  - industrial artificial intelligence
+  - UID
+  - Channel ID
+  - event time
+  - evidentiary eligibility
+  - ASNS
