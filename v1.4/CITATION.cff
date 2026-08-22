@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this public definition, please cite it as below."
+type: report
+title: "Before AI Enters the Physical World: How ASNS Turns Industrial Data into Replayable Time-Series Evidence"
+version: "1.4"
+date-released: 2026-08-23
+authors:
+  - family-names: "Chueh"
+    given-names: "Pohsun"
+publisher: "Embodied Worker Co., Ltd."
+url: "https://github.com/pohsuntw-lab/asns-public-definition"
+repository-code: "https://github.com/pohsuntw-lab/asns-public-definition"
+keywords:
+  - ASNS
+  - industrial AI
+  - Evidence-First AI
+  - data lineage
+  - replayability
+  - UID
+  - CID
