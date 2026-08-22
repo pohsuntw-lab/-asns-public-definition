@@ -117,21 +117,22 @@ AI may revise its interpretation. It may not revise historical evidence to make 
 | Traditional Chinese | [Read online](./ASNS_Public_Definition_White_Paper_v1.3_ZH-TW.md) | [Download PDF](./ASNS_Public_Definition_White_Paper_v1.3_ZH-TW.pdf) | [Download DOCX](./ASNS_Public_Definition_White_Paper_v1.3_ZH-TW.docx) |
 | English | [Read online](./ASNS_Public_Definition_White_Paper_v1.3_EN.md) | [Download PDF](./ASNS_Public_Definition_White_Paper_v1.3_EN.pdf) | [Download DOCX](./ASNS_Public_Definition_White_Paper_v1.3_EN.docx) |
 
-## Version 1.3 Changes
+## Data Purity Research Paper / 資料純度研究論文
 
-Data Purity Research Paper / 資料純度研究論文
-
-Version 2.2 · Published August 23, 2026
+**Version 2.2 · Published August 23, 2026**
 
 This bilingual research paper argues that industrial AI must evaluate data lineage, identity, time semantics, acquisition state, and replayability before treating data from different sources as equivalent evidence.
 
 本中英文研究論文主張：工業AI在使用資料之前，必須先審視其來源血統、身分、時間語意、採集狀態與可回放性；不同來源的資料，不應被視為具有同等證據效力。
 
-Language	Searchable Markdown	PDF	Editable document
-Traditional Chinese	Read online	Download PDF	Download DOCX
-English	Read online	Download PDF	Download DOCX
+| Language | Searchable Markdown | PDF | Editable document |
+|---|---|---|---|
+| Traditional Chinese | [Read online](./data-purity/Data_Purity_Industrial_AI_Lineage_v2.2_ZH-TW.md) | [Download PDF](./data-purity/Data_Purity_Industrial_AI_Lineage_v2.2_ZH-TW.pdf) | [Download DOCX](./data-purity/Data_Purity_Industrial_AI_Lineage_v2.2_ZH-TW.docx) |
+| English | [Read online](./data-purity/Data_Purity_Industrial_AI_Lineage_v2.2_EN.md) | [Download PDF](./data-purity/Data_Purity_Industrial_AI_Lineage_v2.2_EN.pdf) | [Download DOCX](./data-purity/Data_Purity_Industrial_AI_Lineage_v2.2_EN.docx) |
 
-* Publication overview, citation, and verification files
+- [Publication overview, citation, and verification files](./data-purity/)
+
+## Version 1.3 Changes
 
 - Declares the status of ASNS, vCAN, EDC, Tagger, and CID as author-defined technical terms rather than existing international standards.
 - Separates the ASNS architectural proposition from the current vCAN, EDC, and Tagger implementations.
