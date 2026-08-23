@@ -207,7 +207,10 @@ This bilingual research paper argues that industrial AI must evaluate data linea
 ```text
 CHUEH, P. (2026). Before AI Enters the Physical World: How ASNS Turns
 Industrial Data into Replayable Time-Series Evidence (Version 1.4).
-Embodied Worker Co., Ltd. https://doi.org/10.5281/zenodo.21989553
+Embodied Worker Co., Ltd. https://doi.org/10.5281/zenodo.22064492
+
+- **Permanent DOI for all versions:** [10.5281/zenodo.21989553](https://doi.org/10.5281/zenodo.21989553)
+- **Version 1.4 DOI:** [10.5281/zenodo.22064492](https://doi.org/10.5281/zenodo.22064492)
 ```
 
 - **Permanent DOI for all versions:** [10.5281/zenodo.21989553](https://doi.org/10.5281/zenodo.21989553)
